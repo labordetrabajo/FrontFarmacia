@@ -1,0 +1,815 @@
+{
+  "cp": 53,
+  "os": 77,
+  "lista": [
+    {
+      "id": 1,
+      "tipo": "os",
+      "numero": "os01",
+      "estado": "terminado"
+    },
+    {
+      "id": 2,
+      "tipo": "cp",
+      "numero": "cp01",
+      "estado": "terminado"
+    },
+    {
+      "id": 3,
+      "tipo": "os",
+      "numero": "os02",
+      "estado": "terminado"
+    },
+    {
+      "id": 4,
+      "tipo": "cp",
+      "numero": "cp02",
+      "estado": "terminado"
+    },
+    {
+      "id": 5,
+      "tipo": "os",
+      "numero": "os03",
+      "estado": "terminado"
+    },
+    {
+      "id": 6,
+      "tipo": "os",
+      "numero": "os04",
+      "estado": "terminado"
+    },
+    {
+      "id": 7,
+      "tipo": "cp",
+      "numero": "cp03",
+      "estado": "terminado"
+    },
+    {
+      "id": 8,
+      "tipo": "os",
+      "numero": "os05",
+      "estado": "terminado"
+    },
+    {
+      "id": 9,
+      "tipo": "cp",
+      "numero": "cp04",
+      "estado": "terminado"
+    },
+    {
+      "id": 10,
+      "tipo": "os",
+      "numero": "os06",
+      "estado": "terminado"
+    },
+    {
+      "id": 11,
+      "tipo": "cp",
+      "numero": "cp05",
+      "estado": "terminado"
+    },
+    {
+      "id": 12,
+      "tipo": "os",
+      "numero": "os07",
+      "estado": "terminado"
+    },
+    {
+      "id": 13,
+      "tipo": "os",
+      "numero": "os08",
+      "estado": "terminado"
+    },
+    {
+      "id": 14,
+      "tipo": "os",
+      "numero": "os09",
+      "estado": "terminado"
+    },
+    {
+      "id": 15,
+      "tipo": "os",
+      "numero": "os10",
+      "estado": "terminado"
+    },
+    {
+      "id": 16,
+      "tipo": "os",
+      "numero": "os11",
+      "estado": "terminado"
+    },
+    {
+      "id": 17,
+      "tipo": "os",
+      "numero": "os12",
+      "estado": "terminado"
+    },
+    {
+      "id": 18,
+      "tipo": "os",
+      "numero": "os13",
+      "estado": "terminado"
+    },
+    {
+      "id": 19,
+      "tipo": "cp",
+      "numero": "cp06",
+      "estado": "terminado"
+    },
+    {
+      "id": 20,
+      "tipo": "cp",
+      "numero": "cp07",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 21,
+      "tipo": "os",
+      "numero": "os14",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 22,
+      "tipo": "cp",
+      "numero": "cp08",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 23,
+      "tipo": "os",
+      "numero": "os15",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 24,
+      "tipo": "os",
+      "numero": "os16",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 25,
+      "tipo": "os",
+      "numero": "os17",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 26,
+      "tipo": "os",
+      "numero": "os18",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 27,
+      "tipo": "os",
+      "numero": "os19",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 28,
+      "tipo": "os",
+      "numero": "os20",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 29,
+      "tipo": "cp",
+      "numero": "cp09",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 30,
+      "tipo": "cp",
+      "numero": "cp10",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 31,
+      "tipo": "os",
+      "numero": "os21",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 32,
+      "tipo": "os",
+      "numero": "os22",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 33,
+      "tipo": "cp",
+      "numero": "cp11",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 34,
+      "tipo": "os",
+      "numero": "os23",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 35,
+      "tipo": "os",
+      "numero": "os24",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 36,
+      "tipo": "cp",
+      "numero": "cp12",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 37,
+      "tipo": "os",
+      "numero": "os25",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 38,
+      "tipo": "cp",
+      "numero": "cp13",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 39,
+      "tipo": "os",
+      "numero": "os26",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 40,
+      "tipo": "cp",
+      "numero": "cp14",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 41,
+      "tipo": "cp",
+      "numero": "cp15",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 42,
+      "tipo": "os",
+      "numero": "os27",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 43,
+      "tipo": "cp",
+      "numero": "cp16",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 44,
+      "tipo": "os",
+      "numero": "os28",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 45,
+      "tipo": "os",
+      "numero": "os29",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 46,
+      "tipo": "cp",
+      "numero": "cp17",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 47,
+      "tipo": "os",
+      "numero": "os30",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 48,
+      "tipo": "os",
+      "numero": "os31",
+      "estado": "terminado",
+      "mostrador": "Caja 1"
+    },
+    {
+      "id": 49,
+      "tipo": "os",
+      "numero": "os32",
+      "estado": "pendiente"
+    },
+    {
+      "id": 50,
+      "tipo": "os",
+      "numero": "os33",
+      "estado": "pendiente"
+    },
+    {
+      "id": 51,
+      "tipo": "os",
+      "numero": "os34",
+      "estado": "pendiente"
+    },
+    {
+      "id": 52,
+      "tipo": "os",
+      "numero": "os35",
+      "estado": "pendiente"
+    },
+    {
+      "id": 53,
+      "tipo": "cp",
+      "numero": "cp18",
+      "estado": "pendiente"
+    },
+    {
+      "id": 54,
+      "tipo": "os",
+      "numero": "os36",
+      "estado": "pendiente"
+    },
+    {
+      "id": 55,
+      "tipo": "os",
+      "numero": "os37",
+      "estado": "pendiente"
+    },
+    {
+      "id": 56,
+      "tipo": "os",
+      "numero": "os38",
+      "estado": "pendiente"
+    },
+    {
+      "id": 57,
+      "tipo": "os",
+      "numero": "os39",
+      "estado": "pendiente"
+    },
+    {
+      "id": 58,
+      "tipo": "cp",
+      "numero": "cp19",
+      "estado": "pendiente"
+    },
+    {
+      "id": 59,
+      "tipo": "cp",
+      "numero": "cp20",
+      "estado": "pendiente"
+    },
+    {
+      "id": 60,
+      "tipo": "os",
+      "numero": "os40",
+      "estado": "pendiente"
+    },
+    {
+      "id": 61,
+      "tipo": "os",
+      "numero": "os41",
+      "estado": "pendiente"
+    },
+    {
+      "id": 62,
+      "tipo": "os",
+      "numero": "os42",
+      "estado": "pendiente"
+    },
+    {
+      "id": 63,
+      "tipo": "os",
+      "numero": "os43",
+      "estado": "pendiente"
+    },
+    {
+      "id": 64,
+      "tipo": "os",
+      "numero": "os44",
+      "estado": "pendiente"
+    },
+    {
+      "id": 65,
+      "tipo": "os",
+      "numero": "os45",
+      "estado": "pendiente"
+    },
+    {
+      "id": 66,
+      "tipo": "cp",
+      "numero": "cp21",
+      "estado": "pendiente"
+    },
+    {
+      "id": 67,
+      "tipo": "os",
+      "numero": "os46",
+      "estado": "pendiente"
+    },
+    {
+      "id": 68,
+      "tipo": "os",
+      "numero": "os47",
+      "estado": "pendiente"
+    },
+    {
+      "id": 69,
+      "tipo": "cp",
+      "numero": "cp22",
+      "estado": "pendiente"
+    },
+    {
+      "id": 70,
+      "tipo": "os",
+      "numero": "os48",
+      "estado": "pendiente"
+    },
+    {
+      "id": 71,
+      "tipo": "os",
+      "numero": "os49",
+      "estado": "pendiente"
+    },
+    {
+      "id": 72,
+      "tipo": "os",
+      "numero": "os50",
+      "estado": "pendiente"
+    },
+    {
+      "id": 73,
+      "tipo": "cp",
+      "numero": "cp23",
+      "estado": "pendiente"
+    },
+    {
+      "id": 74,
+      "tipo": "cp",
+      "numero": "cp24",
+      "estado": "pendiente"
+    },
+    {
+      "id": 75,
+      "tipo": "cp",
+      "numero": "cp25",
+      "estado": "pendiente"
+    },
+    {
+      "id": 76,
+      "tipo": "cp",
+      "numero": "cp26",
+      "estado": "pendiente"
+    },
+    {
+      "id": 77,
+      "tipo": "cp",
+      "numero": "cp27",
+      "estado": "pendiente"
+    },
+    {
+      "id": 78,
+      "tipo": "os",
+      "numero": "os51",
+      "estado": "pendiente"
+    },
+    {
+      "id": 79,
+      "tipo": "os",
+      "numero": "os52",
+      "estado": "pendiente"
+    },
+    {
+      "id": 80,
+      "tipo": "cp",
+      "numero": "cp28",
+      "estado": "pendiente"
+    },
+    {
+      "id": 81,
+      "tipo": "os",
+      "numero": "os53",
+      "estado": "pendiente"
+    },
+    {
+      "id": 82,
+      "tipo": "os",
+      "numero": "os54",
+      "estado": "pendiente"
+    },
+    {
+      "id": 83,
+      "tipo": "cp",
+      "numero": "cp29",
+      "estado": "pendiente"
+    },
+    {
+      "id": 84,
+      "tipo": "cp",
+      "numero": "cp30",
+      "estado": "pendiente"
+    },
+    {
+      "id": 85,
+      "tipo": "os",
+      "numero": "os55",
+      "estado": "pendiente"
+    },
+    {
+      "id": 86,
+      "tipo": "os",
+      "numero": "os56",
+      "estado": "pendiente"
+    },
+    {
+      "id": 87,
+      "tipo": "cp",
+      "numero": "cp31",
+      "estado": "pendiente"
+    },
+    {
+      "id": 88,
+      "tipo": "os",
+      "numero": "os57",
+      "estado": "pendiente"
+    },
+    {
+      "id": 89,
+      "tipo": "cp",
+      "numero": "cp32",
+      "estado": "pendiente"
+    },
+    {
+      "id": 90,
+      "tipo": "os",
+      "numero": "os58",
+      "estado": "pendiente"
+    },
+    {
+      "id": 91,
+      "tipo": "cp",
+      "numero": "cp33",
+      "estado": "pendiente"
+    },
+    {
+      "id": 92,
+      "tipo": "cp",
+      "numero": "cp34",
+      "estado": "pendiente"
+    },
+    {
+      "id": 93,
+      "tipo": "cp",
+      "numero": "cp35",
+      "estado": "pendiente"
+    },
+    {
+      "id": 94,
+      "tipo": "cp",
+      "numero": "cp36",
+      "estado": "pendiente"
+    },
+    {
+      "id": 95,
+      "tipo": "os",
+      "numero": "os59",
+      "estado": "pendiente"
+    },
+    {
+      "id": 96,
+      "tipo": "cp",
+      "numero": "cp37",
+      "estado": "pendiente"
+    },
+    {
+      "id": 97,
+      "tipo": "cp",
+      "numero": "cp38",
+      "estado": "pendiente"
+    },
+    {
+      "id": 98,
+      "tipo": "cp",
+      "numero": "cp39",
+      "estado": "pendiente"
+    },
+    {
+      "id": 99,
+      "tipo": "os",
+      "numero": "os60",
+      "estado": "pendiente"
+    },
+    {
+      "id": 100,
+      "tipo": "cp",
+      "numero": "cp40",
+      "estado": "pendiente"
+    },
+    {
+      "id": 101,
+      "tipo": "cp",
+      "numero": "cp41",
+      "estado": "pendiente"
+    },
+    {
+      "id": 102,
+      "tipo": "cp",
+      "numero": "cp42",
+      "estado": "pendiente"
+    },
+    {
+      "id": 103,
+      "tipo": "os",
+      "numero": "os61",
+      "estado": "pendiente"
+    },
+    {
+      "id": 104,
+      "tipo": "os",
+      "numero": "os62",
+      "estado": "pendiente"
+    },
+    {
+      "id": 105,
+      "tipo": "os",
+      "numero": "os63",
+      "estado": "pendiente"
+    },
+    {
+      "id": 106,
+      "tipo": "os",
+      "numero": "os64",
+      "estado": "pendiente"
+    },
+    {
+      "id": 107,
+      "tipo": "cp",
+      "numero": "cp43",
+      "estado": "pendiente"
+    },
+    {
+      "id": 108,
+      "tipo": "cp",
+      "numero": "cp44",
+      "estado": "pendiente"
+    },
+    {
+      "id": 109,
+      "tipo": "os",
+      "numero": "os65",
+      "estado": "pendiente"
+    },
+    {
+      "id": 110,
+      "tipo": "cp",
+      "numero": "cp45",
+      "estado": "pendiente"
+    },
+    {
+      "id": 111,
+      "tipo": "os",
+      "numero": "os66",
+      "estado": "pendiente"
+    },
+    {
+      "id": 112,
+      "tipo": "cp",
+      "numero": "cp46",
+      "estado": "pendiente"
+    },
+    {
+      "id": 113,
+      "tipo": "cp",
+      "numero": "cp47",
+      "estado": "pendiente"
+    },
+    {
+      "id": 114,
+      "tipo": "cp",
+      "numero": "cp48",
+      "estado": "pendiente"
+    },
+    {
+      "id": 115,
+      "tipo": "cp",
+      "numero": "cp49",
+      "estado": "pendiente"
+    },
+    {
+      "id": 116,
+      "tipo": "os",
+      "numero": "os67",
+      "estado": "pendiente"
+    },
+    {
+      "id": 117,
+      "tipo": "cp",
+      "numero": "cp50",
+      "estado": "pendiente"
+    },
+    {
+      "id": 118,
+      "tipo": "os",
+      "numero": "os68",
+      "estado": "pendiente"
+    },
+    {
+      "id": 119,
+      "tipo": "os",
+      "numero": "os69",
+      "estado": "pendiente"
+    },
+    {
+      "id": 120,
+      "tipo": "os",
+      "numero": "os70",
+      "estado": "pendiente"
+    },
+    {
+      "id": 121,
+      "tipo": "os",
+      "numero": "os71",
+      "estado": "pendiente"
+    },
+    {
+      "id": 122,
+      "tipo": "cp",
+      "numero": "cp51",
+      "estado": "pendiente"
+    },
+    {
+      "id": 123,
+      "tipo": "os",
+      "numero": "os72",
+      "estado": "pendiente"
+    },
+    {
+      "id": 124,
+      "tipo": "os",
+      "numero": "os73",
+      "estado": "pendiente"
+    },
+    {
+      "id": 125,
+      "tipo": "cp",
+      "numero": "cp52",
+      "estado": "pendiente"
+    },
+    {
+      "id": 126,
+      "tipo": "os",
+      "numero": "os74",
+      "estado": "pendiente"
+    },
+    {
+      "id": 127,
+      "tipo": "os",
+      "numero": "os75",
+      "estado": "pendiente"
+    },
+    {
+      "id": 128,
+      "tipo": "os",
+      "numero": "os76",
+      "estado": "pendiente"
+    },
+    {
+      "id": 129,
+      "tipo": "os",
+      "numero": "os77",
+      "estado": "pendiente"
+    },
+    {
+      "id": 130,
+      "tipo": "cp",
+      "numero": "cp53",
+      "estado": "pendiente"
+    }
+  ]
+}
